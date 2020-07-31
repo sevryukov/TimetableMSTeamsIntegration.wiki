@@ -1,8 +1,8 @@
 * Доменный анализ
-    * [Управление Командами (bounded context)](https://github.com/sevryukov/TimetableMSTeamsIntegration/wiki/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0%D0%BC%D0%B8-(bounded-context))
-   * Управление Событиями (bounded context)
+    * [Управление Командами (bounded context)](/Domain%20Analysis/Управление%20Командами%20(bounded%20context).md)
+   * [Управление Событиями (bounded context)](/Domain%20Analysis/Управление%20Cобытиями%20(bounded%20context).md)
 * База Знаний
-   * Архитектура и проектирование
-   * MS Teams API
-   * Git/GitHub
-   * C#/.NET
+   * [Архитектура и проектирование](Knowledge%20Base/Архитектура%20и%20Проектирование.md)
+   * [MS Teams API](Knowledge%20Base/MS%20Teams%20Api.md)
+   * [Git/GitHub](Knowledge%20Base/GitHub.md)
+   * [C#/.NET](Knowledge%20Base/C#(.NET).md)
