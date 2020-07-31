@@ -1,8 +1,8 @@
 - Доменный анализ
-  - [[Управление Командами (bounded context)|/Domain%20Analysis/Управление%20Командами%20(bounded%20context).md]]
-  - [[Управление Событиями (bounded context)|/Domain%20Analysis/Управление%20Cобытиями%20(bounded%20context).md]]
+  - [Управление Командами (bounded context)](https://github.com/sevryukov/TimetableMSTeamsIntegration/wiki/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-%D0%9A%D0%BE%D0%BC%D0%B0%D0%BD%D0%B4%D0%B0%D0%BC%D0%B8-(bounded-context))
+  - [Управление Событиями (bounded context)](https://github.com/sevryukov/TimetableMSTeamsIntegration/wiki/%D0%A3%D0%BF%D1%80%D0%B0%D0%B2%D0%BB%D0%B5%D0%BD%D0%B8%D0%B5-C%D0%BE%D0%B1%D1%8B%D1%82%D0%B8%D1%8F%D0%BC%D0%B8-(bounded-context))
 - База Знаний
-  - [[Архитектура и проектирование|/Knowledge%20Base/Архитектура%20и%20Проектирование.md]]
-  - [[MS Teams API|/Knowledge%20Base/MS%20Teams%20Api.md]]
-  - [[Git/GitHub|/Knowledge%20Base/GitHub.md]]
-  - [[C#/.NET|/Knowledge%20Base/C#(.NET).md]]
+  - [Архитектура и Проектирование](https://github.com/sevryukov/TimetableMSTeamsIntegration/wiki/%D0%90%D1%80%D1%85%D0%B8%D1%82%D0%B5%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%B8-%D0%9F%D1%80%D0%BE%D0%B5%D0%BA%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5)
+  - [MS Teams API](https://github.com/sevryukov/TimetableMSTeamsIntegration/wiki/MS-Teams-Api)
+  - [Git/GitHub](https://github.com/sevryukov/TimetableMSTeamsIntegration/wiki/GitHub)
+  - [C#/.NET](https://github.com/sevryukov/TimetableMSTeamsIntegration/wiki/C%23(.NET))
