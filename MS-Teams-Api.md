@@ -3,3 +3,4 @@
 * [Запрос маркера доступа](https://docs.microsoft.com/ru-ru/azure/active-directory/develop/v2-oauth2-client-creds-grant-flow)
 * [Репозиторий с созданием MS Graph клиента](https://github.com/microsoftgraph/msgraph-training-dotnet-core) - [туториал к нему](https://docs.microsoft.com/en-us/graph/tutorials/dotnet-core)
 * [Create team](https://docs.microsoft.com/en-us/graph/api/team-put-teams?view=graph-rest-1.0&tabs=http)
+* [Microsoft Graph permissions reference](https://docs.microsoft.com/en-us/graph/permissions-reference)
