@@ -11,3 +11,9 @@
 Смысл с том, что мы можем либо описать БД на языке программирования, а потом ее сгенерировать, либо взять существующую базу и из нее сгенерировать код, а затем в рамках нашей программы работать с сущностями языка. Эта технология в C# очень хорошо работает совместно с [LINQ](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/concepts/linq/).
 
 * [Generating a model from an existing database](https://www.learnentityframeworkcore.com/walkthroughs/existing-database)
+
+## Прочие полезные ссылки
+
+* [Generating realistic fake data in .NET using Bogus](https://www.youtube.com/watch?v=T9pwE1GAr_U&t) - [Bogus package](https://www.nuget.org/packages/Bogus/)
+* [Getting started with Mocking using Moq in .NET (Core, Framework, Standard)](https://www.youtube.com/watch?v=9ZvDBSQa_so&t) - [Moq package](https://www.nuget.org/packages/Moq/)
+* [How to add clean Retrying in .NET Core using Polly](https://www.youtube.com/watch?v=yXzn6HxTufM&t) - [Polly package](https://www.nuget.org/packages/Polly/)
